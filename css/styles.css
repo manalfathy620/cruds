@@ -1,0 +1,194 @@
+/* button{
+    border-radius: 5px;
+    padding: 10px;
+    background-color: rgba(174, 4, 4, 0.5);
+}
+
+.contain{
+    width: 120px;
+    height: 100vh;
+    background-color: brown;
+}
+ul{
+    list-style-type: none;
+}
+
+li{
+  
+    font-size: 24px;
+}
+li:hover    , button:hover{
+    background-color: black;
+    color: white;
+}
+.hide{
+    display: none;
+}
+    
+
+.con img{
+    width: 100px;
+    height: 100px;
+    border: 2px solid gray;
+}
+.con img:hover{
+    border: 2px solid green;
+}
+
+.mid img{
+    width: 380px;
+    height: 380px;
+}
+
+body{
+    width: 2000px;
+    height: 2000px;
+}
+#red,#green{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    cursor: pointer;
+
+}
+#green{
+       background-color:green;
+
+}
+
+#n{
+    width: 20px;
+    height: 20px;
+    background-color: yellowgreen;
+   padding: 5px;
+   position: fixed;
+   right: 10px;
+   bottom: 10px;
+   cursor: pointer;
+   display: none;
+   
+ 
+} */
+
+/* //////////////////////////////////////////////////////////// */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #222;
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.crud{
+    width: 80%;
+    margin: auto;
+}
+.head{
+    text-align: center;
+    margin-bottom: 10px;
+}
+h2,p{
+    text-transform: uppercase;
+}
+input{
+    width: 100%;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: #111;
+    color: white;
+}
+input:focus{
+    transform: scale(1.1);
+}
+.price , .taxes , .ads , .discount , .total{
+    width: 20%;
+}
+.total::before{
+    content:"total : ";
+   
+
+}
+.submit{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: #111;
+    border: 0;
+    border-radius: 20px;
+    color: white;
+    background-color: rgb(71, 5, 133);
+    cursor: pointer;
+}
+.submit:hover{
+    background-color: rgb(144, 75, 208);
+}
+.total{
+    background-color: red;
+    border-radius: 3px;
+
+}
+.btn1,.btn2{
+    width: 40%;
+    border-radius: 5px;
+    padding: 10px;
+    background-color: #111;
+    border: 0;
+    color:white;
+     background-color: rgb(71, 5, 133);
+     cursor: pointer;
+ 
+}
+.delete{
+    width: 100%;
+    padding: 10px;
+    border: 0;
+    border-radius: 10px;
+    background-color: blueviolet;
+    margin-bottom: 10px;
+    cursor: pointer;
+    display: none;
+}
+
+.bt1,.bt2{
+    cursor: pointer;
+   color:white;
+     background-color: rgb(71, 5, 133);
+         border-radius: 5px;
+    padding: 5px;
+    border: 0;
+    
+}
+.bt1:hover,.bt2:hover{
+     transform: scale(1.1);
+     transition: 1s;
+}
+
+.btn1:hover,.btn2:hover{
+     background-color: rgb(144, 75, 208);
+}
+.twosearch{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+.tb{
+    width: 100%;
+    text-align: center;
+}
+#bt1,#bt2{
+    border-radius: 5px;
+    background-color: blueviolet;
+    color: white;
+    padding: 5px;
+    border: 0;
+}
+.delete:hover{
+    transform: scale(1.05);
+    transition: 1s;
+    letter-spacing: 1px;
+}

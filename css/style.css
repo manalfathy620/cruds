@@ -1,0 +1,516 @@
+
+
+
+*{
+    box-sizing: border-box;
+    margin:0;
+    padding: 0;
+}
+body{
+    background-color: blanchedalmond;
+}
+input{
+    padding: 50px;
+}
+
+#btn{
+    margin: 50px;
+    color: green;
+    padding: 50px;
+}
+
+#d1{
+    width: 100%;
+    height: 50px;
+    background-color: yellow;
+}
+#p1{
+
+}
+
+
+/* ************************************ */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* //////////////////////////////////////////////////////////////////////////////////// */
+
+
+
+.team-head{
+    text-align: center;
+    text-transform: capitalize;
+   
+    
+}
+.team-line{
+    width:60px;
+    height: 4px;
+    background-color: blue;
+    margin: auto;
+    margin-top: -15px;
+     margin-bottom: 60px;
+}
+.container{
+    width: 90%;
+    margin: auto;
+}
+
+.team-parentdivs{
+
+}
+
+.team-parentdiv{
+
+    width: 30%;
+    background-color: rgba(240, 74, 14, 0.627);
+    text-align: center;
+    padding: 20px 30px;
+    float: left;
+    position: relative;
+}
+.team-div2{
+    margin: 0px 5%;
+}
+.team-parentdiv img{
+    width: 100%;
+    /* height: 100% */
+
+
+}
+
+.team-img{
+    background-color: blue;
+    position: relative;
+    /* width: 90%;
+    margin: auto; */
+   
+   
+    
+    
+
+
+}
+
+
+
+
+
+.team-overlay{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  visibility: hidden;
+  opacity: 0;
+  transition: 02s;
+
+}
+
+.team-parentdiv:hover .team-overlay{
+    visibility: visible;
+    opacity: 1;
+
+}
+
+.team-overlay a{
+    font-size: 21px;
+    color: white;
+    display: block;
+    background-color: blue;
+    width: 40px;
+    height: 40px;
+    margin-left: auto;
+}
+
+.team-overlay a i{
+    line-height: 40px;
+}
+
+.team-parentdiv::after{
+    position: absolute;
+    content: "";
+
+    width:50%;
+    height: 0;
+
+    bottom: 0;
+    left: 0;
+
+    background: black;
+    opacity: 1;
+  
+
+
+}
+
+.team-parentdiv:hover::after{
+    width:100%;
+    height: 100%;
+      transition: 2s;
+    opacity: 0;
+    
+}
+.div5{
+    width: 600px;
+    height: 600px;
+    background-color: red;
+    margin-top: 100px;
+}
+.div4{
+    width: 200px;
+    height: 300px;
+   
+    
+    background: -webkit-linear-gradient(top, green, green); 
+  
+    position: sticky;
+    top: 50px;
+   
+  
+   
+  
+   
+    
+   
+   
+}
+body{
+    background-color: whit;
+}
+.a{
+    width: 100px;
+    height: 100px;
+    position: absolute;
+      top: 0;
+    left: 0;
+    rotate: 0deg;
+    transform: skew(0);
+   
+   
+  
+    background-color: red;
+    animation-name: square;
+    animation-duration: 5s;
+  
+   
+}
+@keyframes square {
+ 
+
+    25%{
+        left: 0;
+        top: 500px;
+        rotate: 90deg;
+       
+      
+    }
+ 
+  75%{
+     top: 0;
+    left: 500px;
+    rotate: 270deg;
+
+  }
+ 
+}
+
+.v1{
+    width: 50px;
+    height: 50px;
+    background-color: red;
+    float: left;
+}
+.v2{
+    width: 50px;
+    height: 50px;
+    background-color: black;
+    float: left;
+}
+.v4{
+    clear: left;
+}
+
+
+.dd{
+    width: 200px;
+    height: 200px;
+    border: 3px solid red;
+    outline: 3px solid hotpink;
+    outline-offset: 20px; 
+}
+.team-parentdiv::before{
+    position: absolute;
+    content: "";
+
+    width:50%;
+    height: 0;
+
+    top: 0;
+    right: 0;
+
+    background: orange;
+    opacity: 0.5;
+  
+
+
+}
+/* .box{
+  width: 150px;
+  height: 150px;
+  background: blue;
+  margin: 100px auto;
+  border: 10px solid rgb(160, 182, 15);
+  
+  box-shadow:10px 10px 0px 5px red inset ;
+}
+h2{
+    text-align: center;
+    font-size: 50px;
+    text-shadow: -10px 10px 5px red;
+    border: 2px solid black;
+} */
+
+.div1{
+    width: 200px;
+    height: 200px;
+    background-color: red;
+
+    animation-name: change;
+    animation-duration: 3s;
+    position: absolute;
+    /* animation-delay: 2; */
+      
+    
+     /* animation-iteration-count: infinite; */
+     /* animation-delay: 3s; */
+     /* animation-direction: reverse; */
+     /* animation-fill-mode: both; */
+     /* animation-timing-function: ease-in-out; 
+     */
+
+     animation-timing-function: ease;
+
+     /* animation-direction: alternate-reverse; */
+}
+.delete:hover{
+    transform: scale(1.2);
+}/* .div1:hover{
+    animation-play-state: running;
+} */
+
+/* 0******2.5******5*****10 */
+@keyframes change{
+    0%{left:0;
+      }
+   
+  100%{ left:1000px; }
+  /* 100%{left:1000px; } */
+
+
+
+   
+}
+
+
+
+/* ********* */
+/* 
+
+
+
+
+
+
+
+
+
+
+
+
+
+button{
+  padding: 15px 30px;
+  border: none;
+  color: white;
+  background: -webkit-linear-gradient(right, blue, red);
+  border-radius: 30px;
+  text-shadow: 5px 5px 2px white;
+  border-radius: 10px 0px 10px.;
+}
+
+
+
+.box{
+      width: 300px;
+  height: 200px;
+  /* border: 1px solid red; */
+  margin: 100px auto;
+  /* background: -webkit-linear-gradient(20%,green,yellow); */
+  /* background: -webkit-radial-gradient(top right,circle,green,yellow,red) */
+    /* background: -webkit-linear-gradient(top, white, #7a4a1d); */
+
+     /* background:-webkit-radial-gradient(right, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)),url("../images/1.jpg"); */
+   background: -webkit-radial-gradient(top left,red,blue);
+   box-shadow: 10px 10px 0px 0px red inset;
+    /* background-size: cover; */
+    border-radius: 20px;
+    /* opacity: 0.1; */
+ /* background: -webkit-radial-gradient(20%20%,
+  
+  closest-corner,
+  
+yellow,rgb(212, 212, 245)=
+); */
+
+
+.box:hover{
+    /* background:-webkit-radial-gradient(right, rgba(36, 15, 196, 0.3), rgba(0, 0, 0, 0.3)),url(../images/1.jpg) ; */
+    background-size: cover;
+      background:-webkit-radial-gradient(
+      top left,ellipse,
+      rgba(150, 73, 6, 0.1),
+      rgba(174, 4, 4, 0.5)
+    ),
+    url("../images/1.jpg");
+        background-size: cover;
+    
+  
+}
+
+
+ul{
+    list-style: none;
+    
+}
+
+li{
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: black;
+    display: inline-block;
+}
+li:hover{
+    background-color: brownj;
+}
+/* input:in-range{
+    background-color: red;
+}
+input:out-of-range{
+    background-color: blue;
+} */
+
+input:active{
+    outline: none;
+    border: 2px solid blue;
+}
+
+.h > p{
+    color: greenyellow;
+}
+
+.box > p{
+    color: red;
+}
+
+.k ~ p{
+    color: orange;
+}
+.parent > div{
+    color: blue;
+}
+progress{
+    width: 150px;
+    height: 30px;
+    /* background-color: gray; */
+    border:10px solid red;
+    /* border-radius: 100px; */
+   
+}
+
+
+progress::-webkit-progress-value{
+    background-color: aqua;
+
+}
+/* .dd > h2{
+    color:green;
+} */
+ .d1{
+    font-size: 20px;
+ }
+
+.p1{
+    font-size: 2rem;
+}
+
+/* .d1,.h1,.h2,.p1{
+    color: red;
+}
+.dd .h1{
+    color: black;
+}
+.h1:hover{
+    color: green;
+}
+
+.h1:active{
+    color:blueviolet
+} */
+.h11:focus{
+    color: blue;
+}
+
+.team-parentdiv:hover::before{
+    width:100%;
+    height: 100%;
+      transition: 2s;
+   
+    
+}
+
+
+/* ********************************** */
+button{
+    border-radius: 5px;
+    padding: 10px;
+    background-color: rgba(174, 4, 4, 0.5);
+}
+.contain{
+    width: 120px;
+    height: 100vh;
+    background-color: brown;
+}
+ul{
+    list-style-type: none;
+}
+
+li{
+    padding: 5px;
+}
+
+
+
